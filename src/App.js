@@ -17,12 +17,9 @@ function App() {
   const [category, setCategory] = useState(0);
   const [value, setValue] = useState("");
 
-	console.log(collections)
-
   async function getCollection() {
 		const categoryId = category ? `category=${category}` : "";
-		// const page =
-
+		
     try {
       setIsLoading(true);
       const response = await fetch(
